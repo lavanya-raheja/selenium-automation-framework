@@ -1,0 +1,22 @@
+# IntelliJ IDEA files (Private settings)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Compiled Java files
+*.class
+bin/
+
+# Build tools (Maven/Gradle)
+target/
+.gradle/
+build/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
